@@ -1,0 +1,46 @@
+<!-- <p id="one">
+    Hello
+</p>
+
+<script>
+var para = document.getElementById("one")
+console.log(para.textContent)
+para.textContent= "Bye"
+</script>
+
+<h1 id="title">
+    Hello World
+</h1>
+<button onclick="change()">change</button>
+<script>
+    //select h1 tag
+    var head=document.getElementById("title")
+    //printing the word inside h1
+    console.log(head.textContent)
+    //change the h1 tag value
+    // head.textContent="Bye World"
+
+    function change()
+      {
+        head.textContent="Bye World"
+      }
+</script> -->
+
+<input id="num1" value="10">
+<input id="num2" value="20">
+<button onclick="Add()">Add</button>
+<p id="Result"> Result :</p>
+<script>
+        var numvalue=document.getElementById("num1")
+        var numvalue2=document.getElementById("num2")
+        var numvalue3=document.getElementById("Result")
+        console.log(numvalue.value)
+        console.log(numvalue2.value)
+        function Add()
+        {
+            var box1= Number(numvalue.value)
+            var box2=Number(numvalue2.value)
+        var total=box1 + box2
+        numvalue3.textContent=total
+    }
+</script>

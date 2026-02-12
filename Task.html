@@ -1,0 +1,93 @@
+<!-- Task-1 -->
+<!-- <input id="empty" onkeyup="ShowText()" placeholder="">
+<p id="duplicate"></p>
+
+<script>
+    // select the text box
+    var input=document.getElementById("empty")
+    var emp=document.getElementById("duplicate")
+    function ShowText()
+    {
+        emp.textContent=input.value
+    }
+</script> -->
+
+<!-- Task-2 -->
+ <!-- <button onclick="HelloRepeat()">Add Hello</button>
+ <div id="result"></div>
+
+ <script>
+    var div=document.getElementById("result")
+    function HelloRepeat()
+    {
+        var listitem= document.createElement("h1")
+        listitem.textContent="Hello"
+      div.append(listitem)
+    }
+    
+ </script> -->
+
+ <!-- Task -3 -->
+  
+  <!-- <button id="Change" onclick="updateColor()" >Change color</button>
+  <script>
+       var updateColor1=document.getElementById("Change")
+       function updateColor()
+       {
+        updateColor1.style.background="Pink"  
+       }
+  </script> -->
+  <!-- Task -4 -->
+   <!-- <h1 id="Replicatevalue">Name</h1>
+   <button id="Name1" onclick="CallingName(event)">Hari</button>
+   <button id="Name2" onclick="CallingName(event)">John</button>
+   <button id="Name3" onclick="CallingName(event)">Praveen</button>
+   <script>
+    var Name1=document.getElementById("Name1")
+    var Name2=document.getElementById("Name2")
+    var Name3=document.getElementById("Name3")
+    var h1=document.getElementById("Replicatevalue")
+    function CallingName(event)
+    {
+        h1.textContent=event.target.textContent
+    }
+   </script> -->
+   <!-- Task -5 -->
+    <!-- Approach-1
+    <h1  onclick="deleteItem(this)">One</h1>
+    <h1  onclick="deleteItem(this)">Two</h1>
+    <h1  onclick="deleteItem(this)">Three</h1>
+    <h1  onclick="deleteItem(this)">Four</h1>
+    <h1  onclick="deleteItem(this)">Five</h1>
+    <h1  onclick="deleteItem(this)">Six</h1>
+    <script>
+       
+        function deleteItem(element)
+        {
+            element.remove()
+        }
+    </script> -->
+    <!-- Approach - 2 -->
+     <h1  onclick="deleteItem(event)">One</h1>
+     <h1  onclick="deleteItem(event)">Two</h1>
+     <h1  onclick="deleteItem(event)">Three</h1>
+     <h1  onclick="deleteItem(event)">Four</h1>
+     <h1  onclick="deleteItem(event)">Five</h1>
+     <h1  onclick="deleteItem(event)">Six</h1>
+     <script>
+        
+         function deleteItem(event)
+         {
+             event.target.remove()
+         }
+     </script>
+
+     <!-- InnerHTML -->
+      <div id="one">
+        Hello
+      </div>
+      <script>
+        var div=document.getElementById("one")
+        // console.log(div.innerHTML)
+        div.innerHTML="<h1>Bye</h1>"
+      </script>

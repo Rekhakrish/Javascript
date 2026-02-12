@@ -1,0 +1,22 @@
+<style>
+div
+{
+ background-color: cadetblue;
+ height: 200px;
+ width: 200px;
+ transition: 2s;
+}
+.widthmax{
+    width: 400px;
+}
+</style>
+<div id="one"></div>
+<button onclick="Change()">Check</button>
+<script>
+    var box=document.getElementById("one")
+     function Change()
+     {
+          box.style.backgroundColor="Pink"
+          box.setAttribute("class","widthmax")
+     }
+</script>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList</title>
+</head>
+<style>
+    hr{
+        width: 15cm;
+       border: 1px solid black;
+       margin: 0;
+    }
+    body{
+
+        background-image: url('todolist.webp');
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+            background-position: center;
+            height: 1080px;
+            width: 1080px;
+            display: flex;
+    }
+    .properalign
+    {
+       height: 500px;
+       width: 500px;
+       border-top: 8px solid grey;
+       border-bottom: 3px solid gray;
+       border-right: 3px solid gray;
+       border-left: 3px solid gray;
+    }
+</style>
+<body>
+    <div>
+        <h1> TO DO LIST</h1>
+        <hr>
+        <br>
+        <span id="datetime"></span>
+        <br><br>
+    <input id="input">
+    <button onclick="Add(event)"> Add </button>
+    <br><br><br>
+   <div class="properalign">
+    <ul id="listofContainers">
+        <!-- <li>Hello
+            <button onclick="deleteItem(event)"> Delete </button>
+        </li> -->
+    </ul>
+</div>
+</div>
+    <script>
+        function getDAte()
+        {
+            const now=new Date();
+            const date = now.toLocaleDateString(); // formats the date as mm/dd/yyyy
+            const time = now.toLocaleTimeString(); // formats the time
+            document.getElementById("datetime").textContent = `${date} ${time}`;
+        }
+        getDAte()
+        var list=document.getElementById("listofContainers")
+        var input=document.getElementById("input")
+        function Add(event)
+        {
+            var createlist=document.createElement("li")
+            createlist.innerHTML=input.value  +"   " + "<button onclick='deleteItem(event)'> Delete </button>"
+            list.append(createlist)
+        }
+        function deleteItem(event)
+        {
+            event.target.parentElement.remove()
+        }
+    </script>
+</body>
+</html>
